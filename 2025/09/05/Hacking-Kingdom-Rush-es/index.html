@@ -40,10 +40,10 @@
 <meta property="og:image" content="https://calana2.github.io/img/hkrf_img20.png">
 <meta property="og:image" content="https://calana2.github.io/img/hkrf_gif6.gif">
 <meta property="article:published_time" content="2025-09-06T03:59:42.000Z">
-<meta property="article:modified_time" content="2026-07-04T21:26:56.248Z">
+<meta property="article:modified_time" content="2026-08-21T14:09:32.538Z">
 <meta property="article:author" content="s1s1fo">
-<meta property="article:tag" content="game hacking">
-<meta property="article:tag" content="reverse engineering">
+<meta property="article:tag" content="hackeo de videojuegos">
+<meta property="article:tag" content="ingeniería inversa">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://calana2.github.io/img/krf_logo.png">
   
@@ -205,7 +205,7 @@
 <p><img src="/img/hkrf_img18.png"></img></p>
 <p>Para desbloquear al resto supuestamente debía usar un slot online pero buscando por nombres de uno de estos héroes me encontré que en el script<code>if const function§</code>, en su función <code>checkPremiumContent</code> hay un switch que devuelve <code>false</code> para Alric (el héroe disponible al principio):</p>
 <p><img src="/img/hkrf_img19.png"></img></p>
-<p>Entonces cambié todas esas validaciones que se hacen contra “purchasedhéroes” por false, rezando porque me devolviera todos los héroes desbloqueados.</p>
+<p>Entonces cambié todas esas validaciones que se hacen contra “purchasedheroes” por false, rezando porque me devolviera todos los héroes desbloqueados.</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br></pre></td><td class="code"><pre><span class="line">switch(param1)</span><br><span class="line">        &#123;</span><br><span class="line">           case &quot;captain&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           case &quot;nivus&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           case &quot;dierdre&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           case &quot;grawl&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           case &quot;shatra&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           case &quot;ashbite&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           case &quot;cronan&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           case &quot;mirage&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           case &quot;alric&quot;:</span><br><span class="line">              return false;</span><br><span class="line">           default:</span><br><span class="line">              return true;</span><br><span class="line">        &#125;</span><br></pre></td></tr></table></figure>
 
 <p><img src="/img/hkrf_gif4.gif"></img></p>
@@ -236,7 +236,7 @@
       
       
       
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/game-hacking/" rel="tag">game hacking</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/reverse-engineering/" rel="tag">reverse engineering</a></li></ul>
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/hackeo-de-videojuegos/" rel="tag">hackeo de videojuegos</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/ingenieria-inversa/" rel="tag">ingeniería inversa</a></li></ul>
 
     </footer>
   </div>
@@ -244,7 +244,7 @@
     
 <nav id="article-nav">
   
-    <a href="/2026/02/24/pwnable-kr-Toddler-s-Bottle/" id="article-nav-newer" class="article-nav-link-wrap">
+    <a href="/2026/02/24/pwnable-kr-Toddlers-Bottle/" id="article-nav-newer" class="article-nav-link-wrap">
       <strong class="article-nav-caption">Newer</strong>
       <div class="article-nav-title">
         
@@ -283,7 +283,7 @@
   <div class="widget-wrap">
     <h3 class="widget-title">Tags</h3>
     <div class="widget">
-      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/binary-exploitation/" rel="tag">binary exploitation</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/english/" rel="tag">english</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/game-hacking/" rel="tag">game hacking</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/reverse-engineering/" rel="tag">reverse engineering</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/wargame/" rel="tag">wargame</a></li></ul>
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/ctf-wargame/" rel="tag">ctf&#x2F;wargame</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/explotacion-binaria/" rel="tag">explotación binaria</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/hackeo-de-videojuegos/" rel="tag">hackeo de videojuegos</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/ingenieria-inversa/" rel="tag">ingeniería inversa</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/meta/" rel="tag">meta</a></li></ul>
     </div>
   </div>
 
@@ -293,7 +293,7 @@
   <div class="widget-wrap">
     <h3 class="widget-title">Tag Cloud</h3>
     <div class="widget tagcloud">
-      <a href="/tags/binary-exploitation/" style="font-size: 15px;">binary exploitation</a> <a href="/tags/english/" style="font-size: 10px;">english</a> <a href="/tags/game-hacking/" style="font-size: 20px;">game hacking</a> <a href="/tags/reverse-engineering/" style="font-size: 20px;">reverse engineering</a> <a href="/tags/wargame/" style="font-size: 15px;">wargame</a>
+      <a href="/tags/ctf-wargame/" style="font-size: 15px;">ctf/wargame</a> <a href="/tags/explotacion-binaria/" style="font-size: 15px;">explotación binaria</a> <a href="/tags/hackeo-de-videojuegos/" style="font-size: 20px;">hackeo de videojuegos</a> <a href="/tags/ingenieria-inversa/" style="font-size: 20px;">ingeniería inversa</a> <a href="/tags/meta/" style="font-size: 10px;">meta</a>
     </div>
   </div>
 
@@ -302,7 +302,7 @@
   <div class="widget-wrap">
     <h3 class="widget-title">Archives</h3>
     <div class="widget">
-      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/06/">June 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/05/">May 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/02/">February 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/09/">September 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/08/">August 2025</a></li></ul>
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/07/">July 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/06/">June 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/05/">May 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/02/">February 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/09/">September 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/08/">August 2025</a></li></ul>
     </div>
   </div>
 
@@ -313,6 +313,10 @@
     <h3 class="widget-title">Recent Posts</h3>
     <div class="widget">
       <ul>
+        
+          <li>
+            <a href="/2026/07/15/pwnable-kr-Grotesque/">pwnable.kr series (3) - Grotesque</a>
+          </li>
         
           <li>
             <a href="/2026/06/22/GBA-hacking/">Una pequeña introducción al ROM hacking</a>
@@ -328,10 +332,6 @@
         
           <li>
             <a href="/2026/05/04/pwnable-kr-Rookiss/">pwnable.kr series (2) - Rookiss</a>
-          </li>
-        
-          <li>
-            <a href="/2026/02/24/pwnable-kr-Toddler-s-Bottle/">pwnable.kr series (1) - Toddler&#39;s Bottle</a>
           </li>
         
       </ul>
