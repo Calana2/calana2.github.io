@@ -1,0 +1,147 @@
+
+
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://calana2.github.io/</id>
+  <title>El blog de s1s1fo</title>
+  <subtitle>A minimal, responsive and feature-rich Jekyll theme for technical writing.</subtitle>
+  <updated>2026-11-30T19:52:53-05:00</updated>
+  <author>
+    <name>s1s1fo</name>
+    <uri>https://calana2.github.io/</uri>
+  </author>
+  <link rel="self" type="application/atom+xml" href="https://calana2.github.io/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="es-ES"
+    href="https://calana2.github.io/"/>
+  <generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator>
+  <rights> © 2026 s1s1fo </rights>
+  <icon>/assets/img/favicons/favicon.ico</icon>
+  <logo>/assets/img/favicons/favicon-96x96.png</logo>
+
+
+  
+  <entry>
+    <title>Analizando Malware | Nanocore - Parte 2</title>
+    <link href="https://calana2.github.io/posts/malware-Nanocore-2/" rel="alternate" type="text/html" title="Analizando Malware | Nanocore - Parte 2" />
+    <published>2026-11-23T00:30:00-05:00</published>
+  
+    <updated>2026-11-23T00:30:00-05:00</updated>
+  
+    <id>https://calana2.github.io/posts/malware-Nanocore-2/</id>
+    <content type="text/html" src="https://calana2.github.io/posts/malware-Nanocore-2/" />
+    <author>
+      <name>s1s1fo</name>
+    </author>
+
+  
+    
+    <category term="malware" />
+    
+    <category term="nanocore" />
+    
+  
+
+  <summary>En el artículo anterior realicé un análisis sobre una variante del RAT Nanocore, explicando poco a poco los mecanismos que usa y como el ejecutable que teníamos era solo una puesta en escena para la ejecución del ensamblado que realiza el conjunto de acciones que esperamos ver en un principio. En este artículo continuaré con el análisis de decrypted_client.exe.  Análisis inicial  Primero usamos...</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>Analizando Malware | Nanocore - Parte 1</title>
+    <link href="https://calana2.github.io/posts/malware-Nanocore-1/" rel="alternate" type="text/html" title="Analizando Malware | Nanocore - Parte 1" />
+    <published>2026-10-29T23:44:00-05:00</published>
+  
+    <updated>2026-10-29T23:44:00-05:00</updated>
+  
+    <id>https://calana2.github.io/posts/malware-Nanocore-1/</id>
+    <content type="text/html" src="https://calana2.github.io/posts/malware-Nanocore-1/" />
+    <author>
+      <name>s1s1fo</name>
+    </author>
+
+  
+    
+    <category term="malware" />
+    
+    <category term="nanocore" />
+    
+  
+
+  <summary>El troyano de acceso remoto (RAT) NanoCore se descubrió por primera vez en 2013, cuando se vendía en foros clandestinos. Este malware cuenta con diversas funciones:    Registrador de pulsaciones de teclas   Robo de contraseñas   Capacidad de transmitir datos de forma remota al operador   Manipular y visualizar grabaciones de cámaras web   Bloquear la pantalla   Descargar y robar archivos   etc…...</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>pwnable.kr series (4) - Hacker's Secret</title>
+    <link href="https://calana2.github.io/posts/pwnable-kr-Hacker-Secrets/" rel="alternate" type="text/html" title="pwnable.kr series (4) - Hacker&amp;apos;s Secret" />
+    <published>2026-10-16T10:03:12-05:00</published>
+  
+    <updated>2026-10-16T10:03:12-05:00</updated>
+  
+    <id>https://calana2.github.io/posts/pwnable-kr-Hacker-Secrets/</id>
+    <content type="text/html" src="https://calana2.github.io/posts/pwnable-kr-Hacker-Secrets/" />
+    <author>
+      <name>s1s1fo</name>
+    </author>
+
+  
+    
+    <category term="pwnable.kr" />
+    
+  
+
+  <summary>pwnable.kr es un sitio web no comercial que contiene retos enfocados a desarrollar habilidades en explotación binaria, división conocida coloquialmente como “pwn” en sitios afines.  Los retos en pwnable.kr se dividen en cuatro categorías. Ordenadas de la más fácil a la más difícil:    [Toddler’s Bottle]   [Rookiss]   [Grotesque]   [Hacker’s Secret]   En el artículo anterior presenté las solucio...</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>pwnable.kr series (3) - Grotesque</title>
+    <link href="https://calana2.github.io/posts/pwnable-kr-Grotesque/" rel="alternate" type="text/html" title="pwnable.kr series (3) - Grotesque" />
+    <published>2026-07-15T07:27:43-05:00</published>
+  
+    <updated>2026-09-20T19:11:29-05:00</updated>
+  
+    <id>https://calana2.github.io/posts/pwnable-kr-Grotesque/</id>
+    <content type="text/html" src="https://calana2.github.io/posts/pwnable-kr-Grotesque/" />
+    <author>
+      <name>s1s1fo</name>
+    </author>
+
+  
+    
+    <category term="pwnable.kr" />
+    
+  
+
+  <summary>pwnable.kr es un sitio web no comercial que contiene retos enfocados a desarrollar habilidades en explotación binaria, división conocida coloquialmente como “pwn” en sitios afines.  Los retos en pwnable.kr se dividen en cuatro categorías. Ordenadas de la más fácil a la más difícil:    [Toddler’s Bottle]   [Rookiss]   [Grotesque]   [Hacker’s Secret]   En el artículo anterior presenté las solucio...</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>Una pequeña introducción al ROM hacking</title>
+    <link href="https://calana2.github.io/posts/GBA-hacking/" rel="alternate" type="text/html" title="Una pequeña introducción al ROM hacking" />
+    <published>2026-06-22T17:57:11-05:00</published>
+  
+    <updated>2026-09-20T19:11:29-05:00</updated>
+  
+    <id>https://calana2.github.io/posts/GBA-hacking/</id>
+    <content type="text/html" src="https://calana2.github.io/posts/GBA-hacking/" />
+    <author>
+      <name>s1s1fo</name>
+    </author>
+
+  
+    
+    <category term="juegos" />
+    
+  
+
+  <summary>Hoy compartiré una forma sencilla de modificar el comportamiento de juegos para Game Boy Advance. Y otra para casos más complejos usando una API de un emulador. Para este tutorial usaré “Pokemon Mistery Dungeon: Red Rescue Team” (la versión americana) disponible para descargar aquí. Como emulador usaré mgba.  Conceptos básicos  El término ROM literalmente significa ‘Read-Only Memory’, un tipo d...</summary>
+
+  </entry>
+
+</feed>
+
+
